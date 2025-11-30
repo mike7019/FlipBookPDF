@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-beauty-cream: #FDFBF7;
+  --color-beauty-gold: #D4AF37;
+  --color-beauty-rose: #E6B8B8;
+  --color-beauty-dark: #2C2C2C;
+  --font-sans: 'Inter', sans-serif;
+}
+
+/* Custom scrollbar for aesthetic feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b5952f;
+}
